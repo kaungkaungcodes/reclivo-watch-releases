@@ -1,3 +1,5 @@
-4eea7ac1ef015bb22bd3cc49042917271503ec4f1aa123270796295ba3a1009b  Reclivo-Watch-v0.1.0-arm64.apk
-a40e586e02e5c9bd7ea88e6578cc7a2e587f3de118500ad69882c28ff08389ed  Reclivo-Watch-v0.1.0-armv7.apk
-a972bbc771ee7ddb4719cd34d94c47102de86f5db7f9a0badd4517000975f585  update-manifest.json
+20d901119363f2199119036602f536987fef85a0fd8168044baf481720ff89ba  Reclivo-Watch-v0.1.1-arm64.apk
+7f91493059cd7c15c4686df692d0006c89302ab83a4aa235c128abeb3fbdbcec  Reclivo-Watch-v0.1.1-armv7.apk
+38a85f86de1c680d99bc8fe5c4d8b9b4dff865c334c0e7780fc9a19f442474de  patch-arm64-v8a-v1-to-v2.rpatch
+c30bdc34d025080c577e0437e24c8f64bcfb9f9d08b91c3a0a4e694eee09e0e9  patch-armeabi-v7a-v1-to-v2.rpatch
+642a1bf22d0e9e9ecbfcfd6bc1042555e782de29c534dc2caaae8dc92def61ce  update-manifest.json
