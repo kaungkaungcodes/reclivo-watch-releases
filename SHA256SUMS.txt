@@ -1,0 +1,3 @@
+4eea7ac1ef015bb22bd3cc49042917271503ec4f1aa123270796295ba3a1009b  Reclivo-Watch-v0.1.0-arm64.apk
+a40e586e02e5c9bd7ea88e6578cc7a2e587f3de118500ad69882c28ff08389ed  Reclivo-Watch-v0.1.0-armv7.apk
+a972bbc771ee7ddb4719cd34d94c47102de86f5db7f9a0badd4517000975f585  update-manifest.json
